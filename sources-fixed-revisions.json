@@ -12,28 +12,28 @@
         "openembedded-core": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "884a91e689d545238cfabd7926c93663950ca286",
+                "rev": "1dc4b90903b014a610c753ce0cc65b343a17796b",
                 "uri": "https://git.openembedded.org/openembedded-core"
             }
         },
         "meta-yocto": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "7c25b11156553145fa6b241a2d4f65d94438f804",
+                "rev": "e941c69844c28fc40c4f149251f7281207525abe",
                 "uri": "https://git.yoctoproject.org/meta-yocto"
             }
         },
         "yocto-docs": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "197ed05f4f157432e7fcab63ced8df1249217366",
+                "rev": "b7543428e9c5f445d5c169ded1faefa0591e5378",
                 "uri": "https://git.yoctoproject.org/yocto-docs"
             }
         },
         "meta-openembedded": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "f28a144aa0a0ae05ca2ee91e1aef6aa05f6a12db",
+                "rev": "e720cf76b3437f106682805e21e9dfcd0558d6ea",
                 "uri": "https://git.openembedded.org/meta-openembedded"
             },
             "path": "openembedded-core/meta-openembedded"
@@ -41,7 +41,7 @@
         "meta-raspberrypi": {
             "git-remote": {
                 "branch": "wrynose",
-                "rev": "919588393f41b48cb6c5d832aa35e58a19b6762d",
+                "rev": "39feb5cd54a513e7864fe4e096bbdb4073e78b05",
                 "uri": "https://git.yoctoproject.org/meta-raspberrypi"
             },
             "path": "openembedded-core/meta-raspberrypi"
@@ -49,7 +49,7 @@
         "meta-frame": {
             "git-remote": {
                 "branch": "main",
-                "rev": "480d0e787a6f20364a0f506be554081af89a496d",
+                "rev": "main",
                 "uri": "https://github.com/josephabbey/meta-frame.git"
             }
         }
